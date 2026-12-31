@@ -28,7 +28,7 @@ export function calculateInvoiceTotals(
   items: InvoiceItem[],
   vatEnabled: boolean
 ): InvoiceTotals {
-  // TODO: Use items.reduce(...) to sum (item.quantity * item.unit_price_cents)
+
   const subtotal_cents = items.reduce((totalSoFar, currentItem)=>{
     return totalSoFar + ( currentItem.quantity *  currentItem.unit_price_cents)
   },0);
@@ -48,6 +48,6 @@ export function calculateInvoiceTotals(
  * Example: 125000 -> "R 1 250,00" or "R 1,250.00"
  */
 export function formatZAR(cents: number): string {
-  // TODO: Divide cents by 100 and format using Intl.NumberFormat('en-ZA', { style: 'currency', currency: 'ZAR' })
+  
   throw new Error('Not implemented');
 }
